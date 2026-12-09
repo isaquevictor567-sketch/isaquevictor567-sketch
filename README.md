@@ -56,11 +56,11 @@ Planilha de organização com dados da **Porsche**, desenvolvida no Excel como p
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📈 Estatísticas
+## 📈 Projetos
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=isaquevictor567-sketch&show_icons=true&hide_border=true&bg_color=0F172A&title_color=22D3EE&icon_color=22D3EE&text_color=E2E8F0" alt="Estatísticas do GitHub"/>
+
 
 </div>
 
