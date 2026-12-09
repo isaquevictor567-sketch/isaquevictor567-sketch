@@ -17,7 +17,7 @@
 
 ---
 
-## 👋 Sobre mim
+## 🫧☁️🎧 Isaque Victor
 
 Sou o **Isaque**, focado em **tecnologia, programação, inteligência artificial e Excel**. Estou em fase de aprendizado constante e gosto de colocar o que estudo em prática, documentando cada projeto aqui no GitHub.
 
